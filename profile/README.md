@@ -6,7 +6,7 @@
 </div>
 
 ## 👀 What does AzuOS offer?
-AzuOS offers Azura, a Desktop Environment built from the ground up with [Qt](https://en.wikipedia.org/wiki/Qt_(software)) and [Freya ( Skia )](https://freyaui.dev).
+AzuOS offers Azura, a Desktop Environment built from the ground up with [Qt technologies](https://en.wikipedia.org/wiki/Qt_(software)).
 It offers an almost unreal design almost only ever seen in concept designs.
 
 ## 🧐 Why?
@@ -15,7 +15,7 @@ tl;dr it looks awesome stuff, but also why not~
 
 ## 🔧 What does AzuOS run on?
 AzuOS is built on-top of Debian Trixie.
-Azura and its related components are built with the [Qt Framework](https://en.wikipedia.org/wiki/Qt_(software)) under [Rust](https://rust-lang.org), with a few programs built with [Freya](https://freyaui.dev) which uses [Skia](https://skia.org) underneath.
+Azura and its related components are built with the [Qt Framework](https://en.wikipedia.org/wiki/Qt_(software)) under [Rust](https://rust-lang.org) using [cxx-qt](https://kdab.github.io/cxx-qt/book/).
 
 ## 👀 When will the stable release drop?
 _いつか..._   unless~
